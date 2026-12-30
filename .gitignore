@@ -1,0 +1,6 @@
+node_modules/
+frontend/dist/
+ml-model/venv/
+ml-model/__pycache__/
+*.pyc
+.env

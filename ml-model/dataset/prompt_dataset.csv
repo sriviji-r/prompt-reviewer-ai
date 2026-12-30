@@ -1,0 +1,61 @@
+prompt,label
+"hi",Poor
+"help me",Poor
+"write code",Poor
+"explain java",Poor
+"tell me about ai",Poor
+"make a website",Poor
+"do my homework",Poor
+"summarize this",Poor
+"what is python",Poor
+"give me ideas",Poor
+"fix my error",Poor
+"write an essay",Poor
+"explain database",Poor
+"make a resume",Poor
+"teach me math",Poor
+"good morning",Poor
+"solve this problem",Poor
+"need notes for exam",Poor
+"tell about history",Poor
+"write something cool",Poor
+"explain machine learning to me",Medium
+"Write a python script to sort a list of numbers",Medium
+"Give me 5 ideas for a college mini project in web development",Medium
+"Explain the difference between RAM and ROM in simple words",Medium
+"Write a short essay about climate change for my school assignment",Medium
+"How do I connect Node.js to a MongoDB database?",Medium
+"Summarize the main causes of World War 2 in bullet points",Medium
+"Create a study plan for my upcoming final exams in two weeks",Medium
+"Explain how a neural network works for a beginner",Medium
+"Write an email asking my professor for a deadline extension",Medium
+"Give me a list of interview questions for a frontend developer role",Medium
+"Compare React and Angular for building web applications",Medium
+"Write a SQL query to find duplicate records in a users table",Medium
+"Explain object oriented programming concepts with examples",Medium
+"Draft a LinkedIn post about completing my internship",Medium
+"Can you explain how photosynthesis works in plants for my biology class?",Medium
+"Write a Java program to check if a number is prime or palindrome",Medium
+"Give me tips to improve my English speaking skills for placement interviews",Medium
+"Explain what REST API is and why developers use it in backend projects",Medium
+"List the advantages and disadvantages of using cloud computing in business",Medium
+"Act as a senior software engineer. Explain how RESTful APIs work to a second-year computer science student using an analogy of a restaurant. Keep the response under 250 words, use bullet points for the HTTP methods (GET, POST, PUT, DELETE), and include one JSON example.",Good
+"You are an experienced technical writer. Draft a professional email to a professor requesting a 3-day extension on the Database Management Systems assignment due to a medical emergency. Keep the tone polite and concise (under 150 words), and include placeholders for the course code and student ID.",Good
+"Act as a Python tutor. Write a well-commented Python function that validates whether a given string is a palindrome, ignoring spaces, punctuation, and letter casing. Provide 3 test cases with expected outputs in a Markdown table and explain the time complexity.",Good
+"Role: Career Coach. Create a 4-week study roadmap for a final-year B.Tech student preparing for full-stack developer interviews. Focus on HTML/CSS, JavaScript, React, Node.js, and SQL. Format the output as a week-by-week table with daily topics and one mini-project per week.",Good
+"You are a nutritionist. Suggest a vegetarian high-protein meal plan for a college student on a budget of 200 INR per day. Include breakfast, lunch, dinner, and one snack. Display the meals in a table with estimated protein (grams) and cost for each item. Avoid protein powders.",Good
+"Act as a cybersecurity analyst. Explain SQL Injection to a non-technical startup founder. Structure the response into: 1) Simple Definition, 2) Real-world Risk, 3) A short vulnerable vs. secure SQL query example, and 4) Three prevention steps. Keep it under 300 words.",Good
+"Write a responsive React functional component for a login form with email and password fields, basic client-side validation, and a loading spinner on submit. Use Tailwind CSS for styling. Do not use any external form libraries. Return only the code and a brief usage example.",Good
+"Act as a data analyst. Given a CSV with columns (date, product, category, revenue), write a Pandas script to calculate monthly revenue growth percentage and identify the top 3 categories by revenue. Include error handling for missing values and print the final summary as a clean DataFrame.",Good
+"Summarize the attached research paper abstract for an executive audience with no AI background. Limit the summary to 5 bullet points, each under 20 words, focusing on the problem solved, methodology, key results, and business impact. Avoid jargon.",Good
+"You are an English teacher. Correct the grammar and improve the clarity of the following paragraph without changing its original meaning. Output two sections: 'Corrected Version' and 'List of Changes' explaining why each correction was made in simple terms. Example: 'He go to school' -> 'He goes to school' (Subject-verb agreement).",Good
+"Act as a database architect. Design a normalized 3NF SQL schema for a college library management system that tracks students, books, authors, and borrowing history. Provide the CREATE TABLE statements with primary keys, foreign keys, and appropriate constraints, followed by one sample SELECT query for overdue books.",Good
+"Explain the difference between supervised, unsupervised, and reinforcement learning for a machine learning exam. Format as a comparison table with columns: Learning Type, Data Required, Common Algorithms (at least 2), and Real-world Example. End with a 2-sentence memory trick.",Good
+"Generate 5 multiple-choice questions on Operating Systems CPU Scheduling (FCFS, SJF, Round Robin) suitable for undergraduate CS exams. For each question, provide 4 options (A-D), indicate the correct answer, and include a 1-sentence explanation.",Good
+"Act as a product manager. Write a concise product requirements description for a mobile app that helps college students split hostel bills and track expenses. Include: Target Users, 4 Core Features, 2 Non-functional Requirements, and 1 Success Metric. Use clear headings.",Good
+"Role: Senior Frontend Engineer. Review this CSS snippet for accessibility and mobile responsiveness issues. Point out each issue with its exact line reference, explain why it hurts usability, and provide the corrected CSS code block. Example input: font-size: 10px; -> Output: Increase to at least 16px for readability.",Good
+"You are a college placement mentor. Help me answer the interview question 'Tell me about yourself' for a junior Java developer role. I have completed one Spring Boot project and a 2-month internship. Write a 60-second spoken script divided into Present, Past, and Future sections.",Good
+"Act as a biology professor. Explain the light-dependent and light-independent stages of photosynthesis for a first-year student. Use a structured outline with numbered steps, list the inputs and outputs of each stage in a table, and keep the explanation accurate and under 350 words.",Good
+"Write a Node.js Express middleware function that checks for a JWT token in the Authorization header, verifies it using jsonwebtoken, and returns a 401 JSON error if missing or invalid. Include JSDoc comments and show how to attach it to a protected /api/profile route.",Good
+"Act as a UI/UX designer. Suggest 3 color palettes for a calm, modern study-timer web application aimed at university students. For each palette, provide exact hex codes for Background, Primary, Secondary, Accent, and Text, plus a 1-sentence rationale ensuring WCAG AA contrast.",Good
+"You are a marketing strategist. Create 3 Instagram caption options for launching a handmade eco-friendly notebook brand targeting college students. Keep each caption under 120 characters, use a friendly tone, include 1 call-to-action, and add 4 relevant hashtags.",Good
